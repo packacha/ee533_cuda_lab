@@ -1,0 +1,25 @@
+CPU runtimes
+CPU execution time (N = 512): 0.212346 seconds
+CPU execution time (N = 1024): 1.729698 seconds
+CPU execution time (N = 2048): 61.461283 seconds
+
+GPU runtimes measured by clock.h
+GPU execution time (N = 512): 0.189317 seconds
+GPU execution time (N = 1024): 0.132123 seconds
+GPU execution time (N = 2048): 0.203142 seconds
+
+GPU runtimes measured by cuda
+GPU execution time: 0.001128 seconds 
+GPU execution time: 0.008729 seconds 
+GPU execution time: 0.068875 seconds 
+
+Optimized Tiled GPU runtimes measured by cuda
+GPU execution time: 0.000691 seconds 
+GPU execution time: 0.005470 seconds 
+GPU execution time: 0.043711 seconds 
+
+
+cuBlas runtimes: 
+GPU execution time: 0.000499 seconds 
+GPU execution time: 0.001281 seconds 
+GPU execution time: 0.007486 seconds 
